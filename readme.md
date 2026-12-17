@@ -1,7 +1,6 @@
 ```text
-construction data analyst working across bim, finance, and decision-support systems.
-
-bachelor of engineering and technology in computer photonics, itmo university.
+education:  BEng in computer photonics, ITMO University.
+occupation: construction data analyst working across bim, finance, and decision-support systems.
 
 my journey as a developer began with pascal, fortran, c++, matlab, and labview. more recently, i spent several years
 deepening my skills in r/shiny, my favorite environment for data analysis.
